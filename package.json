@@ -1,0 +1,9 @@
+{
+  "name": "course-management-system",
+  "version": "1.0.0",
+  "description": "Course Management System using Node.js HTTP module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
